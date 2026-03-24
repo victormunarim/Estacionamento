@@ -1,3 +1,5 @@
+package org.example;
+
 public class Veiculo {
     private final String placa;
 
